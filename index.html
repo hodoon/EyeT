@@ -227,7 +227,7 @@
                         <img class="w-full h-48 object-cover" src="resources/게임 핵심구성 1.png" alt="사시 유형 분류" onerror="this.onerror=null;this.src='https://placehold.co/600x400/334155/E2E8F0?text=Feature+2';">
                         <div class="p-6">
                             <h4 class="text-xl font-semibold text-brand-blue mb-2">사시 유형 분류</h4>
-                            <p class="text-dark-text">YOLOv5 모델을 RoboFlow로 라벨링, 증강한 약 1,500장의 학습 데이터로 학습하여 상사시, 하사시, 좌사시, 우사시를 정확히 분류한 후 MediaPipe Iris로 추출한 눈 영역과 동공 좌표를 입력으로 사용하여 맞춤형 교정 훈련에 연동</p>
+                            <p class="text-dark-text">YOLOv5 모델을 RoboFlow로 라벨링, 원본 509장을 3,182장으로 증강한 데이터로 학습하여 정상, 내사시, 외사시, 상사시, 하사시를 분류한 후 MediaPipe Iris로 추출한 눈 영역과 동공 좌표를 입력으로 사용하여 맞춤형 교정 훈련에 연동</p>
                         </div>
                     </div>
                     <!-- 기능 3 -->
@@ -256,8 +256,8 @@
                 <h3 class="text-2xl font-semibold text-white mb-4">5. 결과 및 성과 (Results)</h3>
                 <div class="bg-dark-card p-6 rounded-lg shadow-md">
                     <ul class="list-disc list-inside space-y-3 text-dark-text text-lg">
-                        <li>YOLOv5 모델 정확도: <span class="font-semibold text-white">상사시(93.4%), 하사시(93.2%), 좌사시(92.8%), 우사시(92.6%)</span></li>
-                        <li>MediaPipe Iris 기반 실시간 시선 추적: <span class="font-semibold text-white">CPU 환경에서도 25~30 FPS 실현</span></li>
+                        <li>YOLOv5 모델 성능(mAP@0.5): <span class="font-semibold text-white">평균 0.489</span> — 정상 0.734, 내사시 0.625, 외사시 0.384, 상사시 0.380, 하사시 0.323 (<a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003354628" target="_blank" rel="noopener" class="text-brand-blue hover:underline">실천공학교육논문지 18(3), 2026</a>)</li>
+                        <li>MediaPipe Iris 기반 <span class="font-semibold text-white">실시간 시선 추적</span> 구현</li>
                         <li>맞춤형 교정 게임 연동 성공, 사용자 테스트에서 <span class="font-semibold text-white">흥미도 및 지속 참여율 증가</span> 확인</li>
                     </ul>
                 </div>
