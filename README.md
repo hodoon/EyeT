@@ -6,7 +6,7 @@
 
 ## 프로젝트 소개
 
-**EyeT**는 AI 모델(YOLOv8)을 활용해 사용자의 눈 상태를 실시간으로 분석하고,
+**EyeT**는 AI 모델(YOLOv5)을 활용해 사용자의 눈 상태를 실시간으로 분석하고,
 사시 유형에 따라 개인화된 시선 추적 훈련 게임을 제공합니다.
 
 병원 방문 없이 웹캠만으로 사시 여부를 간단히 확인하고, 게임 형태의 재활 훈련을 할 수 있습니다.
@@ -19,7 +19,7 @@
 
 ### 1단계. AI 사시 진단
 - 웹캠으로 10초간 얼굴을 촬영
-- YOLOv8 모델이 실시간으로 눈 이미지를 분석
+- YOLOv5 모델이 실시간으로 눈 이미지를 분석
 - 5가지 사시 유형 진단
 
 | 진단 결과 | 설명 |
@@ -46,14 +46,14 @@
               ↕ WebSocket
          [Python 백엔드 (FastAPI)]
               ↓
-         [YOLOv8 모델] → 사시 진단 결과
+         [YOLOv5 모델] → 사시 진단 결과
               ↓
          [Phaser.js 게임] ← [MediaPipe 시선 추적]
 ```
 
 - **프론트엔드**: React + TypeScript + Phaser.js + Tailwind CSS
 - **백엔드**: Python + FastAPI + WebSocket
-- **AI 모델**: YOLOv8 (사시 분류)
+- **AI 모델**: YOLOv5 (사시 분류)
 - **시선 추적**: MediaPipe FaceLandmarker (홍채 랜드마크)
 
 ---
